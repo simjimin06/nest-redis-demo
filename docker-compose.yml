@@ -4,6 +4,7 @@ services:
   postgres:
     image: postgres:15
     container_name: demo_postgres
+    cpus: 0.5
     environment:
       POSTGRES_USER: nestuser
       POSTGRES_PASSWORD: nestpassword
